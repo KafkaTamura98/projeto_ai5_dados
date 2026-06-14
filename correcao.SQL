@@ -1,0 +1,1 @@
+ALTER TABLE publicacoes_ai5 RENAME COLUMN dc_soucer TO dc_source;
